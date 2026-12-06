@@ -1,0 +1,6 @@
+{
+  "name": "Veritas Career - Local-First AI Job-Search Copilot",
+  "description": "Local-first human-in-the-loop job search copilot with watchlist RSS/ATS ingestion, plaintext normalization, deduplication, and webhook notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
